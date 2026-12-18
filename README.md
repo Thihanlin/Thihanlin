@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Thihan
-- 👀 I’m interested in ...Power Automate,Powershell,Python,Script, SQL, Linux, Virtualization, DR
+- 👀 I’m interested in ...Power Automate,Powershell,Python,Script, Terraform,Docker, Azure, Linux, Virtualization, DR
 - 🌱 I’m currently learning ...everything
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
